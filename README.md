@@ -1,1 +1,1 @@
-# u4eba44
+#python piano.py запуск
